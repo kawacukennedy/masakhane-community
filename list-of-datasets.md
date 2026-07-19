@@ -87,4 +87,5 @@
 |------|--------|--------|--------|--------|--------|
 |Yoruba| ~1 GB  | ~ 4 hours| |[transcriptions](https://www.openslr.org/resources/86/annotation_info.txt) | [OpenSLR](https://openslr.org/86/)|
 |kiSwahili| 1.7 GB  | ~ 6 hours| 1 | transcriptions | [TWB-Gamayun](https://gamayun.translatorswb.org/data/)|
+|Afrikaans, Sesotho, Setswana, isiXhosa| | | | transcriptions | [OpenSLR 32](https://www.openslr.org/32/)|
 
