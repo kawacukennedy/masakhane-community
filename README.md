@@ -8,7 +8,7 @@
 <img src="https://pbs.twimg.com/profile_images/1255858628986384384/d7Lk9I-w_400x400.jpg" >
 </div>
 
-**MASAKHANE** is an research effort for NLP for African languages that is OPEN SOURCE, CONTINENT-WIDE, DISTRIBUTED and ONLINE. This GitHub repository houses the data, code, results and research for building open baseline NLP results for African languages.
+**MASAKHANE** is a research effort for NLP for African languages that is OPEN SOURCE, CONTINENT-WIDE, DISTRIBUTED and ONLINE. This GitHub repository houses the data, code, results and research for building open baseline NLP results for African languages.
 
 Website: [masakhane.io](https://masakhane.io)
 
@@ -31,11 +31,11 @@ Masakhane roughly translates to “We build together” in isiZulu. Our goal is 
 
 - **Multidisciplinarity** - We truly believe that participation from all fields and experience and that multidisciplinarity leads to a more robust and more inclusive society
 
-- **Everyone has valuable knowledge** - We believe that each person’s individual experiences have value and each person is worth listening too and has something to contribute. 
+- **Everyone has valuable knowledge** - We believe that each person’s individual experiences have value and each person is worth listening to and has something to contribute. 
 
 - **Kindness** - We believe that being considerate, friendly and generous within our community is the best way to support it and encourage more inclusivity
 
-- **Responsibility** - We believe that each person in the technology process has an ethical responsibility to what they produce in the world. For this reason, we actively wreckon with the ethical impacts of our work
+- **Responsibility** - We believe that each person in the technology process has an ethical responsibility to what they produce in the world. For this reason, we actively reckon with the ethical impacts of our work
 
 - **Data sovereignty** - We believe Africans should be able to decide what data represents our communities globally, retain ultimate ownership of that data, and know how it is used
 
@@ -59,7 +59,7 @@ Masakhane roughly translates to “We build together” in isiZulu. Our goal is 
 - Look at our submitted machine translation benchmarks [here](https://github.com/masakhane-io/masakhane-mt/blob/master/language_pairs.md)! Can't see your language? Please submit a benchmark!
 - Check out our [paper](https://arxiv.org/pdf/2003.11529) to be published at AfricaNLP Workshop @ ICLR 2020
 - Check out papers written by our participants [here](https://github.com/masakhane-io/masakhane-community/blob/master/publications.md)
-- Find our more about our [current initiatives](https://github.com/masakhane-io/masakhane-community/blob/master/initiatives.md)
+- Find out more about our [current initiatives](https://github.com/masakhane-io/masakhane-community/blob/master/initiatives.md)
 - Look at our list of [community documents](https://github.com/masakhane-io/masakhane-community/blob/master/community-documents.md)
 - Read our [weekly meeting notes](https://github.com/masakhane-io/masakhane-community/tree/master/meetingsummaries)
 - Follow our publication on [Medium](https://medium.com/masakhane)
@@ -77,7 +77,7 @@ There are many ways to contribute to **MASAKHANE**.
 7. **COMPUTE** - Help with infrastructure and compute! Do you have spare compute to donate? Let us know! We're always looking for more!
 8. **BRAINSTORM** Join our weekly meetings, provide advice or ideas
 9. **STORY-TELLING** - Tell our stories to the world by doing talks about the community, contributing to our [Medium publication](https://medium.com/masakhane), or engaging with media outlets
-10. **MLOps & ML Engineering** - Do you enjoy delving into the MLOps side of machine learning? Are you a software developer looking to hone-in on your ML engineer abilities? Join us to help build tools to support out reproducability, data gathering, and model sharing!
+10. **MLOps & ML Engineering** - Do you enjoy delving into the MLOps side of machine learning? Are you a software developer looking to hone-in on your ML engineer abilities? Join us to help build tools to support our reproducibility, data gathering, and model sharing!
 
 Want more details? Check out our [current initiatives](https://github.com/masakhane-io/masakhane-community/blob/master/initiatives.md)
 
@@ -108,7 +108,7 @@ Keen to help on any of these initiatives? Please see our [message board](https:/
 | Initiative                     | Description                                                                                                            | Slack Channel          | Repository                                           |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------|------------------------|------------------------------------------------------|
 | Machine Translation Benchmarks | Continued expansion and iterations on our language benchmarks as documented on the main GitHUB README                  | #benchmarks            | [HERE](https://github.com/masakhane-io/masakhane-mt) |
-| NER Datasets and Benhmarks | We're busy releasing datasets and research around NER                 | #ner            | [HERE](https://github.com/masakhane-io/masakhane-ner) |
+| NER Datasets and Benchmarks | We're busy releasing datasets and research around NER                 | #ner            | [HERE](https://github.com/masakhane-io/masakhane-ner) |
 | Dataset Creation               | We never have enough data. More is always needed. We have a number of members finding creative ways to build datasets. | #datasetcreation       |                                                      |
 | Reproducibility                | The goal is to ensure reproducibility and comparability of models and results.                                         | #reproducibility       |                                                      |
 | Takalani NLP                   | Development of Language Models for South African languages                                                             | #takalani-nlp          |                                                      |
