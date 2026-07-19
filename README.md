@@ -2,7 +2,7 @@
 
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
-[![Slack Status](https://img.shields.io/badge/slack-join_chat-white.svg?logo=slack&style=social)](https://join.slack.com/t/masakhane-nlp/shared_invite/enQtODM3ODA3ODE0ODIwLTAyYzg3M2E3Nzg4Y2I3NzgxNDg4MmNlZDE4OTBjMzBjMjg4NTcxMWZlYTg3ZDljMTU4M2FjOTk3MDVjOWM2NGM)
+[![Slack Status](https://img.shields.io/badge/slack-join_chat-white.svg?logo=slack&style=social)](mailto:masakhanetranslation@gmail.com?subject=Request%20to%20join%20Masakhane%20Slack)
 
 <div align="center">
 <img src="https://pbs.twimg.com/profile_images/1255858628986384384/d7Lk9I-w_400x400.jpg" >
@@ -83,7 +83,7 @@ Want more details? Check out our [current initiatives](https://github.com/masakh
 
 ## How do I join?
 
-1. Join our [Slack](https://join.slack.com/t/masakhane-nlp/shared_invite/enQtODM3ODA3ODE0ODIwLTAyYzg3M2E3Nzg4Y2I3NzgxNDg4MmNlZDE4OTBjMzBjMjg4NTcxMWZlYTg3ZDljMTU4M2FjOTk3MDVjOWM2NGM)
+1. Email us at masakhanetranslation@gmail.com to request an invite to our [Slack workspace](https://masakhane-nlp.slack.com)
 2. Request to join our [Google Group](https://groups.google.com/forum/#!forum/masakhane-nlp) - this will add you to our weekly meetings
 
 3. So we can feature you on our webpage [masakhane.io](https://masakhane.io), please fill in our membership form [HERE](https://forms.gle/VpCyX7miBySNDfcAA):
